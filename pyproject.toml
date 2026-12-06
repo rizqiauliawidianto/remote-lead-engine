@@ -1,0 +1,13 @@
+[project]
+name = "remote-lead-engine"
+version = "0.2.0"
+description = "Zero-dependency Python 3 CLI aggregating remote engineering listings from Hacker News Hiring, Remotive, and Arbeitnow."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Rizqi Aulia Widianto", email = "rizqiauliawidianto@gmail.com" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://rizqiauliawidianto.github.io/"
+Repository = "https://github.com/rizqiauliawidianto/remote-lead-engine"
